@@ -1,0 +1,21 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Valentine Week</title>
+<style>
+body{background:#ffccd5;text-align:center;font-family:Arial}
+.heart{color:red;font-size:40px;animation:pulse 1s infinite}
+@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.2)}100%{transform:scale(1)}}
+</style>
+</head>
+<body>
+<h1 class="heart">Viswanatha ❤️ Simran</h1>
+<h2 id="day"></h2>
+<script>
+const days=["Rose Day","Propose Day","Chocolate Day","Teddy Day","Promise Day","Hug Day","Kiss Day","Valentine’s Day"];
+let i=0;
+setInterval(()=>{document.getElementById("day").innerText=days[i++%days.length]},2000);
+</script>
+</body>
+</html>
